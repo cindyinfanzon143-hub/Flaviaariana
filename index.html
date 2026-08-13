@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bautizo de Flavia Ariana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Música de fondo: agrega tu archivo musica.mp3 en la misma carpeta -->
+<audio id="musicaFondo" src="musica.mp3" loop></audio>
+<button class="btn-musica" id="btnMusica" aria-label="Activar o pausar música">🔇</button>
+
+<!-- ============ PORTADA ============ -->
+<section class="pantalla portada" id="portada">
+  <div class="deco deco-top-left">🕊️</div>
+  <div class="deco deco-top-right">🕊️</div>
+  <div class="globos globos-izq">🎈</div>
+  <div class="globos globos-der">🎈</div>
+
+  <p class="eyebrow">Acompáñanos a ser parte de</p>
+
+  <div class="cruz-wrap">
+    <div class="cruz">✝</div>
+    <div class="flores-cruz">🌿🤍🌿</div>
+  </div>
+
+  <h1 class="titulo-script">Mi Bautizo</h1>
+
+  <p class="texto-portada">
+    Estamos muy felices de<br>
+    compartir este momento tan<br>
+    importante con ustedes.
+  </p>
+
+  <button class="btn-ver" id="btnVer">
+    <span class="btn-icono">✉️</span>
+    <span>VER INVITACIÓN</span>
+  </button>
+  <p class="haz-clic">HAZ CLIC AQUÍ</p>
+</section>
+
+<!-- ============ INVITACIÓN ============ -->
+<main class="invitacion" id="invitacion">
+
+  <!-- Bautizo de nuestra hija -->
+  <section class="pantalla bloque-nombre">
+    <div class="cruz chico">✝</div>
+    <h2 class="titulo-script grande">Bautizo</h2>
+    <p class="subtitulo">DE NUESTRA HIJA</p>
+
+    <div class="cinta">
+      <span>Flavia Ariana</span>
+    </div>
+
+    <div class="foto-marco">
+      <img src="foto-flavia.jpg" alt="Flavia Ariana" onerror="this.style.display='none'; this.parentElement.classList.add('sin-foto')">
+    </div>
+
+    <p class="frase">
+      En este día tan especial, la luz de Dios<br>
+      se encontrará en mi corazón para iluminar<br>
+      todo el camino de mi vida
+    </p>
+
+    <p class="etiqueta-familia">Mis padres</p>
+    <p class="nombres-familia">Franci Infanzon Yupanqui</p>
+    <p class="nombres-familia">Alex Palian Quispe</p>
+
+    <p class="etiqueta-familia agradezco">Agradezco mucho a</p>
+    <p class="etiqueta-familia">Mis padrinos</p>
+    <p class="nombres-familia">Lizbet Díaz Huaman</p>
+    <p class="nombres-familia">Cindy Infanzon Yupanqui</p>
+    <p class="frase chica">Para aceptar ser parte de<br>nuestro camino</p>
+
+    <div class="fecha-destacada">
+      <span>SÁBADO</span>
+      <span class="numero-dia">24</span>
+      <span>OCTUBRE</span>
+    </div>
+  </section>
+
+  <!-- Cuenta regresiva -->
+  <section class="franja-verde">
+    <p class="cuanto-falta">¿Cuánto falta?</p>
+    <div class="contador" id="contador">
+      <div class="unidad"><span id="dias">00</span><small>Días</small></div>
+      <div class="unidad"><span id="horas">00</span><small>Horas</small></div>
+      <div class="unidad"><span id="minutos">00</span><small>Minutos</small></div>
+      <div class="unidad"><span id="segundos">00</span><small>Segundos</small></div>
+    </div>
+  </section>
+
+  <!-- El gran día -->
+  <section class="pantalla bloque-cronograma">
+    <h2 class="titulo-script grande">El gran día</h2>
+    <div class="linea-cronograma">
+      <div class="evento">
+        <span class="icono">⛪</span>
+        <p class="evento-nombre">Misa</p>
+        <p class="evento-hora">Por confirmar</p>
+      </div>
+      <div class="evento">
+        <span class="icono">🎉</span>
+        <p class="evento-nombre">Recepción</p>
+        <p class="evento-hora">4:00 pm</p>
+      </div>
+    </div>
+
+    <div class="tarjeta-lugar">
+      <p class="lugar-titulo">CEREMONIA <span class="lugar-hora">- Hora por confirmar</span></p>
+      <p class="lugar-nombre">Iglesia Santa Ana</p>
+      <a class="btn-ubicacion" href="https://www.google.com/maps/search/?api=1&query=Iglesia+Santa+Ana" target="_blank" rel="noopener">
+        📍 VER UBICACIÓN
+      </a>
+    </div>
+
+    <div class="tarjeta-lugar">
+      <p class="lugar-titulo">RECEPCIÓN <span class="lugar-hora">- 4:00 PM</span></p>
+      <p class="lugar-nombre">Local Valencia</p>
+      <p class="lugar-direccion">Jr. Los Laureles Mz W Lote 02, Carmen Alto</p>
+      <a class="btn-ubicacion" href="https://www.google.com/maps/search/?api=1&query=Jr.+Los+Laureles+Mz+W+Lote+02+Carmen+Alto" target="_blank" rel="noopener">
+        📍 VER UBICACIÓN
+      </a>
+    </div>
+  </section>
+
+  <!-- Confirmación -->
+  <section class="franja-verde confirmacion">
+    <p class="confirmacion-texto">
+      Nos encantará saber que nos acompañarás,<br>
+      permítenos preparar los detalles confirmando<br>
+      tu asistencia.
+    </p>
+    <a class="btn-confirmar" href="https://wa.me/?text=Confirmo%20mi%20asistencia%20al%20bautizo%20de%20Flavia%20Ariana" target="_blank" rel="noopener">
+      📞 CONFIRMA TU ASISTENCIA
+    </a>
+    <p class="te-esperamos">¡Te esperamos!</p>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
